@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Appointment Booking System</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">Appointment System</a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="appointment.html">Appointments</a></li>
+          <li><a href="book_appointment.html">Book Appointment</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="registration.html">Register</a></li>
+        </ul>
+      </nav>
+      <button class="btn secondary-btn logout-btn" type="button">Logout</button>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="dashboard-header">
+        <div>
+          <p class="dashboard-bread">Dashboard</p>
+          <h1>Appointment Overview</h1>
+        </div>
+      </header>
+
+      <section class="welcome-panel">
+        <div>
+          <h2>Welcome back, Alex</h2>
+          <p>Here is your appointment summary and recent activity for today.</p>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <h3>Total Appointments</h3>
+          <p class="stat-value">128</p>
+          <span class="stat-meta">All scheduled appointments</span>
+        </article>
+        <article class="stat-card">
+          <h3>Upcoming Appointments</h3>
+          <p class="stat-value">24</p>
+          <span class="stat-meta">Appointments in the next 7 days</span>
+        </article>
+        <article class="stat-card">
+          <h3>Completed Appointments</h3>
+          <p class="stat-value">92</p>
+          <span class="stat-meta">Successfully finished</span>
+        </article>
+        <article class="stat-card">
+          <h3>Cancelled Appointments</h3>
+          <p class="stat-value">12</p>
+          <span class="stat-meta">Cancelled or missed</span>
+        </article>
+      </section>
+
+      <section class="recent-appointments">
+        <div class="section-header">
+          <h2>Recent Appointments</h2>
+          <p>Review the latest appointment updates and statuses.</p>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Client</th>
+                <th>Service</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Maria Gomez</td>
+                <td>Doctor Consultation</td>
+                <td>Jun 14, 2026</td>
+                <td>10:00 AM</td>
+                <td><span class="status-pill status-upcoming">Upcoming</span></td>
+              </tr>
+              <tr>
+                <td>James Lee</td>
+                <td>Salon Booking</td>
+                <td>Jun 13, 2026</td>
+                <td>2:00 PM</td>
+                <td><span class="status-pill status-completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Sophia Patel</td>
+                <td>Business Meeting</td>
+                <td>Jun 12, 2026</td>
+                <td>4:30 PM</td>
+                <td><span class="status-pill status-cancelled">Cancelled</span></td>
+              </tr>
+              <tr>
+                <td>Eric Johnson</td>
+                <td>Doctor Consultation</td>
+                <td>Jun 11, 2026</td>
+                <td>9:00 AM</td>
+                <td><span class="status-pill status-completed">Completed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
